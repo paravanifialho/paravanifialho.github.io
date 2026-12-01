@@ -562,6 +562,7 @@ footer a:hover { color: var(--dourado); }
 
     <div class="form-card" id="form-wrapper">
       <form action="https://formspree.io/f/xkoaoljq" method="POST">
+        <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="perfil" id="campo-perfil" value="Comprador de Imóvel">
 
         <div class="section-label">Seus dados</div>
@@ -569,13 +570,13 @@ footer a:hover { color: var(--dourado); }
           <div class="field"><label>Nome completo <span style="color:#C9A84C">*</span></label><input type="text" name="nome" placeholder="Como prefere ser chamado(a)" required></div>
           <div class="field"><label>WhatsApp <span style="color:#C9A84C">*</span></label><input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required></div>
         </div>
-        <div class="field"><label>E-mail <span style="color:#C9A84C">*</span></label><input type="email" name="email" placeholder="seu@email.com" required></div>
+        <div class="field"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com"></div>
 
         <div class="section-label">O imóvel</div>
         <div class="grid-2">
           <div class="field">
             <label>Tipo de imóvel</label>
-            <select name="tipo_imovel" required>
+            <select name="tipo_imovel">
               <option value="">Selecione</option>
               <option>Apartamento</option>
               <option>Apartamento + vaga separada</option>
@@ -585,11 +586,11 @@ footer a:hover { color: var(--dourado); }
               <option>Outro</option>
             </select>
           </div>
-          <div class="field"><label>Localização do imóvel <span style="color:#C9A84C">*</span></label><input type="text" name="localizacao_imovel" placeholder="Bairro e cidade" required></div>
+          <div class="field"><label>Localização do imóvel</label><input type="text" name="localizacao_imovel" placeholder="Bairro e cidade"></div>
         </div>
         <div class="field">
           <label>Valor aproximado da transação</label>
-          <select name="valor_transacao" required>
+          <select name="valor_transacao">
             <option value="">Selecione a faixa</option>
             <option>Até R$ 300.000</option>
             <option>R$ 300.001 a R$ 600.000</option>
@@ -611,7 +612,7 @@ footer a:hover { color: var(--dourado); }
         </div>
         <div class="field">
           <label>Em que ponto está a negociação?</label>
-          <select name="estagio" required>
+          <select name="estagio">
             <option value="">Selecione</option>
             <option>Ainda procurando — quero entender os riscos</option>
             <option>Já encontrei o imóvel, não assinei nada ainda</option>
@@ -621,9 +622,9 @@ footer a:hover { color: var(--dourado); }
           </select>
         </div>
         <div class="field">
-          <label>Serviço de interesse <span style="color:#C9A84C">*</span></label>
+          <label>Serviço de interesse</label>
           <div class="radio-group">
-            <label class="radio-opt"><input type="radio" name="servico" required value="Análise de matrícula"><span>Análise de matrícula</span></label>
+            <label class="radio-opt"><input type="radio" name="servico" value="Análise de matrícula"><span>Análise de matrícula</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Análise de contrato"><span>Análise de contrato</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Assessoria completa"><span>Assessoria completa</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Quero orientação"><span>Quero orientação</span></label>

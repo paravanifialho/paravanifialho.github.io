@@ -218,6 +218,7 @@ footer a:hover { color: var(--dourado); }
 
     <div class="form-card">
       <form action="https://formspree.io/f/xkoaoljq" method="POST">
+        <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="area" value="Direito de Família">
 
         <div class="section-label">Seus dados</div>
@@ -225,13 +226,13 @@ footer a:hover { color: var(--dourado); }
           <div class="field"><label>Nome completo <span style="color:#C9A84C">*</span></label><input type="text" name="nome" placeholder="Como prefere ser chamado(a)" required></div>
           <div class="field"><label>WhatsApp <span style="color:#C9A84C">*</span></label><input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required></div>
         </div>
-        <div class="field"><label>E-mail <span style="color:#C9A84C">*</span></label><input type="email" name="email" placeholder="seu@email.com" required></div>
+        <div class="field"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com"></div>
 
         <div class="section-label">Sobre o caso</div>
         <div class="field">
-          <label>Assunto de interesse <span style="color:#C9A84C">*</span></label>
+          <label>Assunto de interesse</label>
           <div class="radio-group">
-            <label class="radio-opt"><input type="radio" name="servico" required value="Divórcio consensual"><span>Divórcio consensual</span></label>
+            <label class="radio-opt"><input type="radio" name="servico" value="Divórcio consensual"><span>Divórcio consensual</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Inventário extrajudicial"><span>Inventário extrajudicial</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Inventário judicial"><span>Inventário judicial</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Partilha de bens"><span>Partilha de bens</span></label>

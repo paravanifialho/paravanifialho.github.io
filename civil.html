@@ -261,18 +261,19 @@ footer { background: var(--azul-escuro); padding: 28px 60px; border-top: 1px sol
     </div>
     <div class="form-card">
       <form action="https://formspree.io/f/xkoaoljq" method="POST">
+        <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="area" value="Direito Civil">
         <div class="section-label">Seus dados</div>
         <div class="grid-2">
           <div class="field"><label>Nome completo <span style="color:#C9A84C">*</span></label><input type="text" name="nome" placeholder="Como prefere ser chamado(a)" required></div>
           <div class="field"><label>WhatsApp <span style="color:#C9A84C">*</span></label><input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required></div>
         </div>
-        <div class="field"><label>E-mail <span style="color:#C9A84C">*</span></label><input type="email" name="email" placeholder="seu@email.com" required></div>
+        <div class="field"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com"></div>
         <div class="section-label">Sobre o caso</div>
         <div class="field">
-          <label>Assunto de interesse <span style="color:#C9A84C">*</span></label>
+          <label>Assunto de interesse</label>
           <div class="radio-group">
-            <label class="radio-opt"><input type="radio" name="servico" required value="Triagem jurídica express"><span>Triagem express (24h)</span></label>
+            <label class="radio-opt"><input type="radio" name="servico" value="Triagem jurídica express"><span>Triagem express (24h)</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Golpe via Pix ou fraude bancária"><span>Golpe / fraude bancária</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Desbloqueio de conta"><span>Desbloqueio de conta</span></label>
             <label class="radio-opt"><input type="radio" name="servico" value="Impenhorabilidade salarial"><span>Salário bloqueado</span></label>
@@ -283,7 +284,7 @@ footer { background: var(--azul-escuro); padding: 28px 60px; border-top: 1px sol
             <label class="radio-opt"><input type="radio" name="servico" value="Outro"><span>Outro</span></label>
           </div>
         </div>
-        <div class="field"><label>Descreva brevemente a situação <span style="color:#C9A84C">*</span></label><textarea name="descricao" placeholder="O que aconteceu e o que você precisa resolver..." required></textarea></div>
+        <div class="field"><label>Descreva brevemente a situação</label><textarea name="descricao" placeholder="O que aconteceu e o que você precisa resolver..."></textarea></div>
         <div class="field">
           <label>Como chegou até nós?</label>
           <select name="origem">

@@ -300,6 +300,7 @@ footer a:hover { color: var(--dourado); }
 
     <div class="form-card" id="form-wrapper">
       <form action="https://formspree.io/f/xkoaoljq" method="POST">
+        <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="perfil" value="Regularização de Imóvel">
 
         <div class="section-label">Seus dados</div>
@@ -307,7 +308,7 @@ footer a:hover { color: var(--dourado); }
           <div class="field"><label>Nome completo <span style="color:#C9A84C">*</span></label><input type="text" name="nome" placeholder="Como prefere ser chamado(a)" required></div>
           <div class="field"><label>WhatsApp <span style="color:#C9A84C">*</span></label><input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required></div>
         </div>
-        <div class="field"><label>E-mail <span style="color:#C9A84C">*</span></label><input type="email" name="email" placeholder="seu@email.com" required></div>
+        <div class="field"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com"></div>
 
         <div class="section-label">O imóvel</div>
         <div class="grid-2">
@@ -323,7 +324,7 @@ footer a:hover { color: var(--dourado); }
               <option>Outro</option>
             </select>
           </div>
-          <div class="field"><label>Localização do imóvel <span style="color:#C9A84C">*</span></label><input type="text" name="localizacao_imovel" required placeholder="Bairro e cidade"></div>
+          <div class="field"><label>Localização do imóvel</label><input type="text" name="localizacao_imovel" placeholder="Bairro e cidade"></div>
         </div>
 
         <div class="section-label">Qual é o problema</div>
@@ -342,8 +343,8 @@ footer a:hover { color: var(--dourado); }
         </div>
 
         <div class="field">
-          <label>Descreva a situação com suas próprias palavras <span style="color:#C9A84C">*</span></label>
-          <textarea name="descricao" required placeholder="Quanto mais detalhes, melhor conseguimos preparar nossa conversa. Não precisa usar termos jurídicos." required></textarea>
+          <label>Descreva a situação com suas próprias palavras</label>
+          <textarea name="descricao" placeholder="Quanto mais detalhes, melhor conseguimos preparar nossa conversa. Não precisa usar termos jurídicos."></textarea>
         </div>
 
         <div class="field">
