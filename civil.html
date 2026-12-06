@@ -260,7 +260,7 @@ footer { background: var(--azul-escuro); padding: 28px 60px; border-top: 1px sol
       <p>Preencha o formulário. Entraremos em contato em até 24 horas úteis.</p>
     </div>
     <div class="form-card">
-      <form action="https://formspree.io/f/xkoaoljq" method="POST">
+      <form action="https://formspree.io/f/xkoaoljq" method="POST" data-mpf-contact="civil">
         <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="area" value="Direito Civil">
         <div class="section-label">Seus dados</div>
@@ -297,6 +297,7 @@ footer { background: var(--azul-escuro); padding: 28px 60px; border-top: 1px sol
         </div>
         <p class="privacy-txt">As informações fornecidas destinam-se exclusivamente à triagem do atendimento e contato inicial, observada a legislação de proteção de dados aplicável. O preenchimento deste formulário não implica contratação de serviços advocatícios nem estabelece relação advogado-cliente.</p>
         <button type="submit" class="btn-enviar">Enviar solicitação de contato</button>
+        <p class="privacy-txt" role="status" aria-live="polite" data-mpf-status hidden></p>
       </form>
     </div>
   </div>
@@ -317,5 +318,6 @@ footer { background: var(--azul-escuro); padding: 28px 60px; border-top: 1px sol
   </div>
 </footer>
 
+<script src="mpf-contato.js?v=1" defer></script>
 </body>
 </html>
