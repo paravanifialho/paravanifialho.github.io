@@ -299,7 +299,7 @@ footer a:hover { color: var(--dourado); }
     </div>
 
     <div class="form-card" id="form-wrapper">
-      <form action="https://formspree.io/f/xkoaoljq" method="POST">
+      <form action="https://formspree.io/f/xkoaoljq" method="POST" data-mpf-contact="regularizacao">
         <input type="hidden" name="_next" value="https://mpfadvocacia.com.br/obrigado.html">
         <input type="hidden" name="perfil" value="Regularização de Imóvel">
 
@@ -360,6 +360,7 @@ footer a:hover { color: var(--dourado); }
 
         <p class="privacy-txt">As informações fornecidas destinam-se exclusivamente à triagem do atendimento. Os dados informados serão utilizados exclusivamente para triagem do atendimento e contato inicial, observada a legislação de proteção de dados aplicável. O preenchimento deste formulário não implica contratação de serviços advocatícios nem estabelece relação advogado-cliente.</p>
         <button type="submit" class="btn-enviar">Enviar descrição da situação</button>
+        <p class="privacy-txt" role="status" aria-live="polite" data-mpf-status hidden></p>
       </form>
     </div>
 
@@ -376,5 +377,6 @@ footer a:hover { color: var(--dourado); }
   <a href="index.html">← Página inicial</a>
 </footer>
 
+<script src="mpf-contato.js?v=1" defer></script>
 </body>
 </html>
