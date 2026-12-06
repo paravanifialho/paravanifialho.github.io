@@ -567,81 +567,10 @@ footer a:hover { color: var(--dourado); }
 
         <div class="section-label">Seus dados</div>
         <div class="grid-2">
-          <div class="field"><label>Nome completo <span style="color:#C9A84C">*</span></label><input type="text" name="nome" placeholder="Como prefere ser chamado(a)" required></div>
-          <div class="field"><label>WhatsApp <span style="color:#C9A84C">*</span></label><input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required></div>
+          <div class="field"><label for="imovel-nome">Nome <span style="color:#C9A84C">*</span></label><input id="imovel-nome" type="text" name="nome" autocomplete="name" placeholder="Como prefere ser chamado(a)" required></div>
+          <div class="field"><label for="imovel-whatsapp">WhatsApp <span style="color:#C9A84C">*</span></label><input id="imovel-whatsapp" type="tel" name="whatsapp" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
         </div>
-        <div class="field"><label>E-mail</label><input type="email" name="email" placeholder="seu@email.com"></div>
-
-        <div class="section-label">O imóvel</div>
-        <div class="grid-2">
-          <div class="field">
-            <label>Tipo de imóvel</label>
-            <select name="tipo_imovel">
-              <option value="">Selecione</option>
-              <option>Apartamento</option>
-              <option>Apartamento + vaga separada</option>
-              <option>Casa</option>
-              <option>Imóvel comercial</option>
-              <option>Terreno</option>
-              <option>Outro</option>
-            </select>
-          </div>
-          <div class="field"><label>Localização do imóvel</label><input type="text" name="localizacao_imovel" placeholder="Bairro e cidade"></div>
-        </div>
-        <div class="field">
-          <label>Valor aproximado da transação</label>
-          <select name="valor_transacao">
-            <option value="">Selecione a faixa</option>
-            <option>Até R$ 300.000</option>
-            <option>R$ 300.001 a R$ 600.000</option>
-            <option>R$ 600.001 a R$ 1.000.000</option>
-            <option>R$ 1.000.001 a R$ 2.000.000</option>
-            <option>Acima de R$ 2.000.000</option>
-          </select>
-        </div>
-
-        <div class="section-label">Situação atual</div>
-        <div class="field">
-          <label>Forma de pagamento</label>
-          <div class="radio-group">
-            <label class="radio-opt"><input type="radio" name="pagamento" value="À vista"><span>À vista</span></label>
-            <label class="radio-opt"><input type="radio" name="pagamento" value="Financiamento bancário"><span>Financiamento bancário</span></label>
-            <label class="radio-opt"><input type="radio" name="pagamento" value="Com FGTS"><span>Com FGTS</span></label>
-            <label class="radio-opt"><input type="radio" name="pagamento" value="FGTS + Financiamento"><span>FGTS + Financiamento</span></label>
-          </div>
-        </div>
-        <div class="field">
-          <label>Em que ponto está a negociação?</label>
-          <select name="estagio">
-            <option value="">Selecione</option>
-            <option>Ainda procurando — quero entender os riscos</option>
-            <option>Já encontrei o imóvel, não assinei nada ainda</option>
-            <option>Recebi minuta de contrato</option>
-            <option>Já dei sinal — preciso revisar o contrato</option>
-            <option>Em processo de financiamento</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Serviço de interesse</label>
-          <div class="radio-group">
-            <label class="radio-opt"><input type="radio" name="servico" value="Análise de matrícula"><span>Análise de matrícula</span></label>
-            <label class="radio-opt"><input type="radio" name="servico" value="Análise de contrato"><span>Análise de contrato</span></label>
-            <label class="radio-opt"><input type="radio" name="servico" value="Assessoria completa"><span>Assessoria completa</span></label>
-            <label class="radio-opt"><input type="radio" name="servico" value="Quero orientação"><span>Quero orientação</span></label>
-          </div>
-        </div>
-        <div class="field"><label>Observações (opcional)</label><textarea name="observacoes" placeholder="Descreva brevemente sua situação ou dúvida principal..."></textarea></div>
-        <div class="field">
-          <label>Como chegou até nós?</label>
-          <select name="origem">
-            <option value="">Selecione</option>
-            <option>Indicação</option>
-            <option>Google</option>
-            <option>Instagram</option>
-            <option>Corretor</option>
-            <option>Outro</option>
-          </select>
-        </div>
+        <div class="field"><label for="imovel-relato">Conte brevemente o que aconteceu (opcional)</label><textarea id="imovel-relato" name="observacoes" maxlength="1200" placeholder="Ex.: recebi o contrato de compra e quero conferir antes de assinar. Não inclua CPF nem outros dados sensíveis."></textarea></div>
 
         <p class="privacy-txt">As informações fornecidas destinam-se exclusivamente à triagem do atendimento. Os dados informados serão utilizados exclusivamente para triagem do atendimento e contato inicial, observada a legislação de proteção de dados aplicável. O preenchimento deste formulário não implica contratação de serviços advocatícios nem estabelece relação advogado-cliente.</p>
         <button type="submit" class="btn-enviar">Enviar solicitação de contato</button>
@@ -651,7 +580,7 @@ footer a:hover { color: var(--dourado); }
     <div class="success-box" id="form-success">
       <div style="font-size:2.5rem">✓</div>
       <h3>Solicitação recebida</h3>
-      <p>Entraremos em contato em até 24 horas úteis pelo WhatsApp ou e-mail informado.<br>Se for urgente, entre em contato diretamente pelo WhatsApp do escritório.</p>
+      <p>Entraremos em contato em até 24 horas úteis pelo WhatsApp informado.<br>Se for urgente, entre em contato diretamente pelo WhatsApp do escritório.</p>
     </div>
   </div>
 </div>
